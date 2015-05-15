@@ -39,63 +39,63 @@ vocabulary index
 * Logistic | 後方支援部
 * Finance/Administration | 財務／総務部
 * アカウンタビリティ（説明責任）Accountability
-* アジア欧州財団(ASEF)ASEF
-* アジア開発銀行(ADB)ADB
+* アジア欧州財団(ASEF)ASEF | Asia-Europe Foundation
+* アジア開発銀行(ADB)ADB | Asian Development Bank
 * 案件監理
 * アンタイド/タイド援助
-* 一般無償資金協力
+* 一般無償資金協力 | General Grant Aid
 * ウルグアイ・ラウンド
 * 円借款（有償資金協力）
 * 援助協調
 * 海外経済協力会議
-* 開発援助委員会
-* カウンターパートCounter Part
+* 開発援助委員会 | Development Assistance Committee
+* カウンターパート | Counter Part
 * 環境・社会開発セクター・プログラム無償
 * 環境プログラム無償
-* 感染症
-* 官民連携
-* 機材供与
-* 技術移転
-* 技術協力
+* 感染症 | Infectious Disease
+* 官民連携 | Public Private Partnership
+* 機材供与 | Provision of Equipment
+* 技術移転 | Transfer of Technology
+* 技術協力 | Technical Cooperation
 * キャパシティ・デベロップメント
 * 協力準備調査
-* 緊急支援無償
+* 緊急支援無償 | Emergency Grant Aid
 * クールアース・パートナーシップ
-* 草の根・人間の安全保障無償資金協力
-* グッド・ガバナンスGood Governance
-* クラウンエイジェンツ(CA)Crown Agents
+* 草の根・人間の安全保障無償資金協力 | Grant Aid for Grassroots Human Security
+* グッド・ガバナンス | Good Governance
+* クラウンエイジェンツ(CA) | Crown Agents for Oversea Governments and Administrations Limited
 * グラント
-* 携行機材
-* 経済協力開発機構(OECD)OECD
+* 携行機材 | Equipment Accompanied by Expert Dispatch
+* 経済協力開発機構(OECD)OECD | Organization for Economic Cooperation and Development
 * 経済構造改善努力支援無償
-* ケネディ・ラウンド(KR)
-* 後発開発途上国
-* 交換公文(E/N)
-* 口上書(N/V)
-* 構造調整プログラム
+* ケネディ・ラウンド(KR) | Kennedy Round
+* 後発開発途上国 | Least Development Countries
+* 交換公文(E/N) | Exchange of Notes
+* 口上書(N/V) | Note Verbale
+* 構造調整プログラム | Structural Adjustment Program
 * コールドチェーン
-* 小型武器問題
+* 小型武器問題 | Problems Associated with Small Arms and Light Weapons
 * 国際機関
-* 国際協力機構(JICA)JICA
-* 国際協力銀行(JBIC)JBIC
-* 国際獣疫事務局(OIE)OIE
-* 国際通貨基金(IMF)IMF
-* 国連開発計画(UNDP)UNDP
-* 国連プロジェクト・サービス機関(UNOPS)UNOPS
-* コミュニティ開発支援無償
+* 国際協力機構(JICA)JICA | Japan International Cooperation Agency
+* 国際協力銀行(JBIC)JBIC | Japan Bank for International Cooperation
+* 国際獣疫事務局(OIE)OIE | The World Organization for Animal Health
+* 国際通貨基金(IMF)IMF | International Monetary Fund
+* 国連開発計画(UNDP)UNDP | United Nations Development Program
+* 国連プロジェクト・サービス機関(UNOPS)UNOPS | United Nations Office for Project Service
+* コミュニティ開発支援無償 | Grant Aid for Community Empowerment
 * 債務救済
 * サブ・サハラ・アフリカ
-* 支出純額
-* 自助努力
-* 事前調査(P/S)
-* 借款契約
-* 食糧援助（KR援助）
-* 食糧増産援助（2KR援助)
-* 食糧問題
-* 地雷問題
-* 人道的援助
-* ステークホールダー（利害関係者）
-* 政府開発援助（ODA)ODA
+* 支出純額 | Net Disbursement
+* 自助努力 | Self-reliant Efforts
+* 事前調査(P/S) | Preliminary Survey
+* 借款契約 | Loan Agreement
+* 食糧援助（KR援助） | Kennedy Round Food Aid
+* 食糧増産援助（2KR援助) | Grant Aid for Increased Food Production
+* 食糧問題 | Food Crisis
+* 地雷問題 | Mine Problem
+* 人道的援助 | Humanitarian Assistance
+* ステークホールダー（利害関係者） | Stakeholder
+* 政府開発援助（ODA)ODA | Official Development Assistance
 * 世界銀行（国際復興開発銀行）(IBRD)IBRD
 * 世界食糧計画(WFP)WFP
 * 世界保健機関(WHO)WHO
