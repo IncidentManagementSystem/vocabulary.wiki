@@ -143,5 +143,3 @@ vocabulary index
 * 有償資金協力
 * 予防接種拡大計画(EPI)
 * 個人防護具 | Personal Prorective Equipment
-
-License: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
