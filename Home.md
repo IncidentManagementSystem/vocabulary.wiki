@@ -38,7 +38,7 @@ vocabulary index
 * Planning | 計画情報部
 * Logistic | 後方支援部
 * Finance/Administration | 財務／総務部
-* アカウンタビリティ（説明責任）Accountability
+* [Accountability | 説明責任](https://github.com/IncidentManagementSystem/vocabulary/wiki/Accountability-%E8%AA%AC%E6%98%8E%E8%B2%AC%E4%BB%BB)
 * アジア欧州財団(ASEF)ASEF | Asia-Europe Foundation
 * アジア開発銀行(ADB)ADB | Asian Development Bank
 * 案件監理
@@ -143,3 +143,5 @@ vocabulary index
 * 有償資金協力
 * 予防接種拡大計画(EPI)
 * 個人防護具 | Personal Prorective Equipment
+
+License: [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
