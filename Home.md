@@ -1,4 +1,4 @@
-Welcome to the vocabulary wiki!
+vocabulary index
 
 * Transportation | 輸送支援
 * Communications | 通信支援
