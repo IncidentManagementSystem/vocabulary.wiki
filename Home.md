@@ -142,3 +142,4 @@ vocabulary index
 * モニタリング
 * 有償資金協力
 * 予防接種拡大計画(EPI)
+* 個人防護具 | Personal Prorective Equipment
